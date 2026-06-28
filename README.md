@@ -2,6 +2,8 @@
 
 ![Osteoporosis](https://www.1stchoicemedcare.com/wp-content/uploads/2025/05/heroimage0.284155001745241713.jpg.avif)
 
+
+
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-0.24%2B-orange?style=flat-square&logo=scikit-learn)
 ![Pandas](https://img.shields.io/badge/pandas-1.3%2B-green?style=flat-square&logo=pandas)
